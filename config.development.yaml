@@ -1,0 +1,2 @@
+port: 8672
+log_level: error
